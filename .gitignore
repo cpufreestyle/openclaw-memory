@@ -1,0 +1,4 @@
+﻿# Exclude .dreams and other temp files
+memory/.dreams/
+*.pyc
+__pycache__/
