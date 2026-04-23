@@ -1,0 +1,25 @@
+{
+  "id": "o9cq805y0ucptsoex34dt4jv-6wg@im.wechat",
+  "name": "GitHub/Gitee项目列表",
+  "status": "active",
+  "createdAt": "2026-04-23T14:26:16.933Z",
+  "updatedAt": "2026-04-23T15:41:30.205Z",
+  "agents": [
+    {
+      "id": "agent_0fypm1ec",
+      "name": "Main Agent",
+      "role": "assistant",
+      "status": "idle",
+      "createdAt": "2026-04-23T14:26:16.933Z",
+      "model": "unknown",
+      "systemPrompt": ""
+    }
+  ],
+  "summary": {
+    "id": "summary_3t0dza1r",
+    "title": "GitHub/Gitee项目列表",
+    "createdAt": "2026-04-23T14:26:16.933Z",
+    "file": "summary_3t0dza1r.md"
+  },
+  "lastMessageCount": 75
+}
