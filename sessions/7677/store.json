@@ -1,0 +1,25 @@
+{
+  "id": "7677",
+  "name": "鼠标skill+记忆同步",
+  "status": "active",
+  "createdAt": "2026-04-23T11:43:44.572Z",
+  "updatedAt": "2026-04-23T11:43:44.572Z",
+  "agents": [
+    {
+      "id": "agent_m7fo5jp1",
+      "name": "Main Agent",
+      "role": "assistant",
+      "status": "idle",
+      "createdAt": "2026-04-23T11:43:44.572Z",
+      "model": "unknown",
+      "systemPrompt": ""
+    }
+  ],
+  "summary": {
+    "id": "summary_fa36g7l6",
+    "title": "鼠标skill+记忆同步",
+    "createdAt": "2026-04-23T11:43:44.572Z",
+    "file": "summary_fa36g7l6.md"
+  },
+  "lastMessageCount": 100
+}
