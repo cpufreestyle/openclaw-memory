@@ -1,0 +1,25 @@
+{
+  "id": "session-1777014439125-gqlpsk",
+  "name": "Coze Studio部署修复",
+  "status": "active",
+  "createdAt": "2026-04-24T09:30:26.036Z",
+  "updatedAt": "2026-04-24T09:30:26.036Z",
+  "agents": [
+    {
+      "id": "agent_s393pztp",
+      "name": "Main Agent",
+      "role": "assistant",
+      "status": "idle",
+      "createdAt": "2026-04-24T09:30:26.036Z",
+      "model": "unknown",
+      "systemPrompt": ""
+    }
+  ],
+  "summary": {
+    "id": "summary_ljt2zw6t",
+    "title": "Coze Studio部署修复",
+    "createdAt": "2026-04-24T09:30:26.036Z",
+    "file": "summary_ljt2zw6t.md"
+  },
+  "lastMessageCount": 150
+}
