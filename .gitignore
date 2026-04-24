@@ -28,3 +28,4 @@ node_modules/
 *.exe
 *.zip
 *.tar.gz
+.aider*
