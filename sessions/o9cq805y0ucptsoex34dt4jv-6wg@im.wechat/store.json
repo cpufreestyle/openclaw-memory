@@ -1,9 +1,9 @@
 {
   "id": "o9cq805y0ucptsoex34dt4jv-6wg@im.wechat",
-  "name": "GitHub/Gitee项目列表",
+  "name": "iPad画图App开发",
   "status": "active",
   "createdAt": "2026-04-23T14:26:16.933Z",
-  "updatedAt": "2026-04-23T15:41:30.205Z",
+  "updatedAt": "2026-04-25T02:04:52.295Z",
   "agents": [
     {
       "id": "agent_0fypm1ec",
@@ -17,9 +17,9 @@
   ],
   "summary": {
     "id": "summary_3t0dza1r",
-    "title": "GitHub/Gitee项目列表",
+    "title": "iPad画图App开发",
     "createdAt": "2026-04-23T14:26:16.933Z",
     "file": "summary_3t0dza1r.md"
   },
-  "lastMessageCount": 75
+  "lastMessageCount": 25
 }
