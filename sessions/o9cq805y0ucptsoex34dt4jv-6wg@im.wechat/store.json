@@ -1,9 +1,9 @@
 {
   "id": "o9cq805y0ucptsoex34dt4jv-6wg@im.wechat",
-  "name": "iPad画图App开发",
+  "name": "macOS画板App成功运行",
   "status": "active",
   "createdAt": "2026-04-23T14:26:16.933Z",
-  "updatedAt": "2026-04-25T02:04:52.295Z",
+  "updatedAt": "2026-04-25T03:07:39.569Z",
   "agents": [
     {
       "id": "agent_0fypm1ec",
@@ -17,9 +17,9 @@
   ],
   "summary": {
     "id": "summary_3t0dza1r",
-    "title": "iPad画图App开发",
+    "title": "macOS画板App成功运行",
     "createdAt": "2026-04-23T14:26:16.933Z",
     "file": "summary_3t0dza1r.md"
   },
-  "lastMessageCount": 25
+  "lastMessageCount": 28
 }

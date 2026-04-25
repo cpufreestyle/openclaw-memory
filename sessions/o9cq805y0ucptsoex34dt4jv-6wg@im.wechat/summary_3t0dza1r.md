@@ -1,19 +1,17 @@
 ## 任务背景
-用户要求开发 iPad 画图应用，使用 PencilKit 框架，在 Mac mini M4 上开发。
+用户要求开发 iPad 画图应用，因 iOS Simulator Runtime 无法下载，改用 SwiftUI macOS 原生方案。
 
 ## 执行过程
-1. 安装 XcodeGen（Homebrew）
-2. 创建完整 iPad-Draw 项目（project.yml、PencilKit 集成、CanvasView/ColorPicker/Toolbar/BrushSize 等 Swift 文件）
-3. XcodeGen 成功生成 xcodeproj
-4. 编译失败：缺少 iOS 26.4 Simulator Runtime
-5. 尝试命令行下载 runtime 卡住，确认需通过 Xcode GUI 手动安装
-6. 提出方案 B：改用 macOS Catalyst 直接在 Mac 上运行
-7. 记忆已写入 memory/2026-04-25.md
+1. 修复 UIKit 在 macOS 上的 SDK 配置问题，改用 SwiftUI 内置 Canvas 绘图
+2. SwiftUI 版本完全摆脱 UIKit 依赖
+3. `xcodebuild` 编译成功 → BUILD SUCCEEDED
+4. 应用启动，PID 16554，无崩溃正常运行
 
 ## 关键结果
-- 项目已创建：/Users/ding/Projects/iPad-Draw
-- 编译失败，iOS Simulator Runtime 缺失（Xcode 显示 regionIneligible）
-- 记忆已同步到 memory/2026-04-25.md
+- 项目路径：`/Users/ding/Projects/iPad-Draw/`
+- 技术栈：SwiftUI + AppKit（macOS 原生）
+- 功能完整：画笔/荧光笔/橡皮擦、颜色、粗细、撤销/重做、清空、导出PNG（⌘E）、新建（⌘N）、双指缩放
+- 构建成功并运行
 
 ## 结论建议
-待用户确认方案 B（macOS Catalyst），确认后可立即改造项目并编译运行。
+画板 App 已上线运行。用户可在 Mac mini 屏幕上看到窗口进行绘图。记忆已追加到 memory/2026-04-25.md。
